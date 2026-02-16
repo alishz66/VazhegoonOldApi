@@ -1,0 +1,94 @@
+@font-face {
+  font-family: "vazhegoon";
+  src: url("/public/fonts/vazhegoon.eot?j1god2");
+  src: url("/public/fonts/vazhegoon.eot?j1god2#iefix")
+      format("embedded-opentype"),
+    url("/public/fonts/vazhegoon.ttf?j1god2") format("truetype"),
+    url("/public/fonts/vazhegoon.woff?j1god2") format("woff"),
+    url("/public/fonts/vazhegoon.svg?j1god2#vazhegoon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+i {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: "vazhegoon" !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.shz-addWord:before {
+  content: "\e900";
+}
+
+.shz-medal:before {
+  content: "\e901";
+}
+
+.shz-score2:before {
+  content: "\e902";
+}
+
+.shz-score1:before {
+  content: "\e903";
+}
+
+.shz-viewList:before {
+  content: "\e904";
+}
+
+.shz-editList:before {
+  content: "\e905";
+}
+
+.shz-help1:before {
+  content: "\e906";
+}
+
+.shz-help2:before {
+  content: "\e907";
+}
+
+.shz-refresh:before {
+  content: "\e908";
+}
+
+.shz-coins1:before {
+  content: "\e909";
+}
+
+.shz-coins:before {
+  content: "\e90a";
+}
+
+.shz-help3:before {
+  content: "\e90b";
+}
+
+.shz-help5:before {
+  content: "\e90c";
+}
+
+.shz-help4:before {
+  content: "\e90d";
+}
+
+.shz-cancel:before {
+  content: "\e90e";
+}
+
+.shz-coin:before {
+  content: "\e90f";
+}
+
+.shz-home:before {
+  content: "\e910";
+}

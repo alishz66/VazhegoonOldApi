@@ -1,0 +1,1 @@
+﻿Scaffold-DbContext -UseDatabaseNames "Data Source=95.38.61.193\MSSQLSERVER2016;Initial Catalog=hadisweb_game;Persist Security Info=True;User ID=hadisweb_game;Password=1234%Tgb" -Force Microsoft.EntityFrameworkCore.SqlServer -OutputDir Entities -Context "VazhegoonDbContext" -DataAnnotations

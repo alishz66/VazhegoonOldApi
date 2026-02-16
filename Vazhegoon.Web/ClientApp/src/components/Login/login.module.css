@@ -1,0 +1,534 @@
+﻿body {
+    background: #a7e5e9;
+    direction: rtl;    
+    overflow: hidden;
+}
+
+.divMainLogin {
+    width: 800px;
+    height: 550px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-top: -275px;
+    margin-left: -400px;
+    box-shadow: 0px 8px 20px 0px rgba(0, 0, 0, 0.15);
+    -o-box-shadow: 0px 8px 20px 0px rgba(0, 0, 0, 0.15);
+    -ms-box-shadow: 0px 8px 20px 0px rgba(0, 0, 0, 0.15);
+    -moz-box-shadow: 0px 8px 20px 0px rgba(0, 0, 0, 0.15);
+    -webkit-box-shadow: 0px 8px 20px 0px rgba(0, 0, 0, 0.15);
+    background: #fff;
+    border-radius: 10px;
+    display: none;
+}
+.divSignUpBtn{
+    z-index: 10;
+    text-align: center;
+    margin-top: 20px;
+}
+.dlogin {
+}
+
+.divMLogin {
+    position: absolute;
+    /*border: 1px solid #00ffff;*/
+    top: 0px;
+    bottom: 0px;
+    right: 0px;
+    width: 400px;
+    z-index: 3;
+    background: #3786BD;
+    -webkit-border-top-right-radius: 10px;
+    -webkit-border-bottom-right-radius: 10px;
+    -moz-border-radius-topright: 10px;
+    -moz-border-radius-bottomright: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    overflow: hidden;
+    transition: all 0.7s;
+}
+
+.divLogin {
+    position: absolute;
+    /*border: 1px solid #00ffff;*/
+    top: 0px;
+    bottom: 0px;
+    right: 0px;
+    width: 400px;
+    z-index: 3;
+    background: #3786BD;
+    -webkit-border-top-right-radius: 10px;
+    -webkit-border-bottom-right-radius: 10px;
+    -moz-border-radius-topright: 10px;
+    -moz-border-radius-bottomright: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    overflow: hidden;
+    transition: all 0.7s;
+}
+
+.showLogin {
+    width: 800px;
+    -webkit-border-top-left-radius: 10px;
+    -webkit-border-bottom-left-radius: 10px;
+    -moz-border-radius-topleft: 10px;
+    -moz-border-radius-bottomleft: 10px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.divLoginForm {
+    position: absolute;
+    /*border: 1px solid #00ffff;*/
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    width: 400px;
+    z-index: 3;
+    margin-left: -400px;
+    transition: all 0.7s;
+}
+
+.divLoginFormShow {
+    margin-left: 0px;
+}
+
+.divSignup {
+    position: absolute;
+    /*border: 1px solid #ff0000;*/
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    width: 400px;
+    z-index: 2;
+    background: #fff;
+    -webkit-border-top-left-radius: 10px;
+    -webkit-border-bottom-left-radius: 10px;
+    -moz-border-radius-topleft: 10px;
+    -moz-border-radius-bottomleft: 10px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.infoTitle {
+    color: #fff;
+    text-align: right;
+    padding: 10px;
+    margin-right: 40px;
+    font-weight: bolder;
+}
+
+.signupTitle {
+    color: #3786BD;
+    text-align: right;
+    padding: 10px;
+    margin-right: 40px;
+    font-weight: bolder;
+}
+
+.infoContent {
+    color: #fff;
+    text-align: justify;
+    padding: 10px;
+    padding-left: 10px;
+    margin-right: 40px;
+    padding-left: 80px;
+    direction: rtl;
+    line-height: 33px;
+    margin-top: 10px;
+}
+
+.btnHaveAccount {
+    margin-right: 50px;
+    margin-top: 55px;
+}
+
+.vzbtn {
+    background: #fff;
+    border-radius: 5px;
+    color: #11334b;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    width: 150px;
+    text-align: center;
+    display: block;
+    transition: all 0.7s;
+}
+
+.btnHaveAccount:hover {
+    background-color: #e9e9e9;
+}
+
+.loginCenter {
+    position: absolute;
+    height: 170px;
+    top: 50%;
+    margin-top: -85px;
+    width: 100%;
+    direction: ltr;
+}
+
+.gate {
+    display: inline-block;
+    width: 280px;
+    padding: 10px 0 10px 35px;
+    font-family: "Samim";
+    font-weight: 400;
+    color: #377D6A;
+    background: #efefef;
+    border: 0;
+    border-radius: 3px;
+    outline: 0;
+    text-indent: 65px;
+    transition: all .3s ease-in-out;
+}
+
+    .gate::-webkit-input-placeholder {
+        color: #efefef;
+        text-indent: 0;
+        font-weight: 300;
+    }
+
+    .gate + label {
+        display: inline-block;
+        position: absolute;
+        top: 0;
+        left: 0;
+        padding: 7px 15px;
+        text-shadow: 0 1px 0 rgba(19, 74, 70, 0.4);
+        background: #FFD200;
+        transition: all .4s ease-in-out;
+        border-top-left-radius: 3px;
+        border-bottom-left-radius: 3px;
+        transform-origin: left bottom;
+        z-index: 99;
+        width: 62px;
+        font-size: 15px;
+        line-height: 27px;
+        height: 28px;
+    }
+
+        .gate + label:before, .gate + label:after {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            border-radius: 3px;
+            background: #FFD200;
+            transform-origin: left bottom;
+            transition: all .4s ease-in-out;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .gate + label:before {
+            background: rgba(3, 36, 41, 0.2);
+            z-index: -2;
+            right: 20%;
+        }
+
+span:nth-child(2) .gate {
+    text-indent: 85px;
+}
+
+    span:nth-child(2) .gate:focus,
+    span:nth-child(2) .gate:active {
+        text-indent: 0;
+    }
+
+.gate:focus,
+.gate:active {
+    color: #377D6A;
+    text-indent: 0;
+    background: #fff;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+
+    .gate:focus::-webkit-input-placeholder,
+    .gate:active::-webkit-input-placeholder {
+        color: #aaa;
+    }
+
+    .gate:focus + label,
+    .gate:active + label {
+        transform: rotate(-66deg);
+        border-radius: 3px;
+    }
+
+        .gate:focus + label:before,
+        .gate:active + label:before {
+            transform: rotate(10deg);
+        }
+
+.row {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+    .row span {
+        position: relative;
+        display: inline-block;
+        margin: 6px 10px;
+    }
+
+.btnLogin {
+    margin-top: 10px;
+    margin-left: 45px;
+    padding: 5px !important;
+    display: inline-block;
+}
+
+.btnSup {
+    display: inline-block;
+    float: right;
+    margin-right: 50px;
+    margin-top: 14px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+}
+
+.gateBlue {
+    display: inline-block;
+    width: 250px;
+    padding: 11px 0 10px 75px;
+    font-family: "Samim";
+    font-weight: 400;
+    color: #377D6A;
+    background: #efefef;
+    border: 0;
+    border-radius: 3px;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    outline: 0;
+    text-indent: 65px;
+    transition: all .3s ease-in-out;
+    transition: all .3s ease-in-out;
+}
+
+    .gateBlue::-webkit-input-placeholder {
+        color: #efefef;
+        text-indent: 0;
+        font-weight: 300;
+    }
+
+    .gateBlue + label {
+        display: inline-block;
+        position: absolute;
+        top: 0;
+        left: 0;
+        padding: 7px 15px;
+        text-shadow: 0 1px 0 rgba(19, 74, 70, 0.4);
+        background: #4994c8;
+        transition: all .4s ease-in-out;
+        border-top-left-radius: 3px;
+        border-bottom-left-radius: 3px;
+        transform-origin: left bottom;
+        z-index: 99;
+        width: 92px;
+        font-size: 15px;
+        line-height: 27px;
+        color: #fff;
+    }
+
+        .gateBlue + label:before, .gateBlue + label:after {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            border-radius: 3px;
+            background: #4994c8;
+            transform-origin: left bottom;
+            transition: all .4s ease-in-out;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        :global .notValid {
+    background-color: #c85649 !important;
+}
+
+:global .notValid:after {
+        background-color: #c85649 !important;
+    }
+
+.gateBlue + label:before {
+    background: rgba(3, 36, 41, 0.2);
+    z-index: -2;
+    right: 20%;
+}
+
+span:nth-child(2) .gateBlue {
+    text-indent: 85px;
+}
+
+    span:nth-child(2) .gateBlue:focus,
+    span:nth-child(2) .gateBlue:active {
+        text-indent: 0;
+    }
+
+.gateBlue:focus,
+.gateBlue:active {
+    color: #377D6A;
+    text-indent: 0;
+    background: #d8edf5;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+
+    .gateBlue:focus::-webkit-input-placeholder,
+    .gateBlue:active::-webkit-input-placeholder {
+        color: #aaa;
+    }
+
+    .gateBlue:focus + label,
+    .gateBlue:active + label {
+        transform: rotate(-66deg);
+        border-radius: 3px;
+    }
+
+        .gateBlue:focus + label:before,
+        .gateBlue:active + label:before {
+            transform: rotate(10deg);
+        }
+
+.row {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    justify-content: center;
+}
+
+    .row span {
+        position: relative;
+        display: inline-block;
+        margin: 5px 10px;
+    }
+
+.btnSignUp {
+    margin-top: 10px;
+    margin-left: 25px;
+    display: inline-block;
+    background-color: #FFD200;
+}
+
+@media only screen and (max-width: 850px) {
+
+    .divMainLogin {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        top: 0;
+        left: 0%;
+        margin: 0px;
+        box-shadow: 0px 8px 20px 0px rgba(0, 0, 0, 0.15);
+        -o-box-shadow: 0px 8px 20px 0px rgba(0, 0, 0, 0.15);
+        -ms-box-shadow: 0px 8px 20px 0px rgba(0, 0, 0, 0.15);
+        -moz-box-shadow: 0px 8px 20px 0px rgba(0, 0, 0, 0.15);
+        -webkit-box-shadow: 0px 8px 20px 0px rgba(0, 0, 0, 0.15);
+        background: Transparent;
+        border-radius: 10px;
+    }
+
+    .divMLogin {
+        position: inherit;
+        display: inline-block;
+        height: 550px;
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .divSignup {
+        position: inherit;
+        width: 100%;
+        display: inline-block;
+        border-radius: 10px;
+        height: 540px;
+    }
+
+    .divLogin {
+        position: absolute;
+        /*border: 1px solid #00ffff;*/
+        top: 0px;
+        bottom: 0px;
+        left: 0px;
+        width: 100%;
+        z-index: 3;
+        background: #3786BD;
+        -webkit-border-top-right-radius: 10px;
+        -webkit-border-bottom-right-radius: 10px;
+        -moz-border-radius-topright: 10px;
+        -moz-border-radius-bottomright: 10px;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        overflow: hidden;
+        transition: all 0.7s;
+        opacity: 1;
+    }
+
+    .showLogin {
+        height: 300px;
+        -webkit-border-top-left-radius: 10px;
+        -webkit-border-bottom-left-radius: 10px;
+        -moz-border-radius-topleft: 10px;
+        -moz-border-radius-bottomleft: 10px;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+    }
+
+    .showL {
+        opacity: 0;
+    }
+
+    .divLoginForm {
+        position: absolute;
+        /*border: 1px solid #00ffff;*/
+        top: 0px;
+        bottom: 0px;
+        left: 0px;
+        width: 100%;
+        z-index: 3;
+        margin-left: -400px;
+        transition: all 0.7s;
+        visibility:hidden;
+    }
+
+    .divLoginFormShow {
+        margin-left: 0px;
+        visibility: visible;
+    }
+
+    .btnHaveAccount {
+        margin-top: 0px;
+    }
+
+    .btnLogin {
+        /* margin-left: 30px; */
+    }
+
+    .gate {
+        width: 249px;
+    }
+    .infoContent {
+        color: #fff;
+        text-align: justify;
+        padding: 10px;
+        padding-left: 10px;
+        margin-right: 40px;
+        padding-left: 40px !important;
+        direction: rtl;
+        line-height: 33px;
+        margin-top: 10px;
+    }
+}

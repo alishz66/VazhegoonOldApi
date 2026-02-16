@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Vazhegoon.Business.Interop\Vazhegoon.Business.Interop.csproj" />
+    <ProjectReference Include="..\Vazhegoon.Business\Vazhegoon.Business.csproj" />
+    <ProjectReference Include="..\Vazhegoon.Common\Vazhegoon.Common.csproj" />
+    <ProjectReference Include="..\Vazhegoon.DAL.Interop\Vazhegoon.DAL.Interop.csproj" />
+  </ItemGroup>
+
+</Project>
